@@ -1,5 +1,7 @@
-FROM python:3.9
+FROM node:18
 WORKDIR /app
+COPY package*.json ./
+RUN npm install
 COPY . .
-RUN pip install flask
-CMD ["python", "app.py"]
+EXPOSE 3000
+CMD ["node", "app.js"]
