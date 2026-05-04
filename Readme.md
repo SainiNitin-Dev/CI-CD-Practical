@@ -1,9 +1,9 @@
 # CI/CD Pipeline Project
 
-A simple Flask web application demonstrating a complete CI/CD pipeline using Jenkins, Docker, and GitHub.
+A simple Node.js/Express web application demonstrating a complete CI/CD pipeline using Jenkins, Docker, and GitHub.
 
 ## Tech Stack
-- Python/Flask - Application
+- Node.js/Express - Application
 - Docker - Containerization
 - Jenkins - CI/CD Pipeline
 - GitHub - Version Control
@@ -17,7 +17,7 @@ A simple Flask web application demonstrating a complete CI/CD pipeline using Jen
 
 ## How to Run Locally
 ```bash
-pip install flask
-python app.py
+npm install
+node app.js
 ```
-App runs at `http://localhost:5000`
+App runs at `http://localhost:3000`
